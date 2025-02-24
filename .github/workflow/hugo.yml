@@ -9,6 +9,9 @@ on:
       - main  # Set a branch to deploy
   pull_request:
 
+env:
+  AWS_REGION : "eu-west-1"    # AWS region where s3 bucket is deployed 
+  
 jobs:
   deploy:
     runs-on: ubuntu-22.04
