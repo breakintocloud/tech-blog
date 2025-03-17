@@ -1,0 +1,19 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>All Posts - Daniel&#39;s Tech Blog</title>
+        <link>https://yourdomain.com/posts/</link>
+        <description>All Posts | Daniel&#39;s Tech Blog</description>
+        <generator>Hugo -- gohugo.io</generator><language>en</language><copyright>This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.</copyright><lastBuildDate>Mon, 07 Oct 2024 23:45:27 &#43;0200</lastBuildDate><atom:link href="https://yourdomain.com/posts/" rel="self" type="application/rss+xml" /><item>
+    <title>You are a Cloud Talent! 🚀</title>
+    <link>https://yourdomain.com/first_post/</link>
+    <pubDate>Mon, 07 Oct 2024 23:45:27 &#43;0200</pubDate>
+    <author>Fernando Gonçalves</author>
+    <guid>https://yourdomain.com/first_post/</guid>
+    <description><![CDATA[<p>Congratulations on starting your tech blog!</p>
+<p>Getting this blog live is proof that you are an action taker!</p>
+<p>In the next assignments of our <a href="https://www.skool.com/cloudtalents/classroom/dd607c5f?md=310ae6ecdb56402a80e65ac84c61148c" target="_blank" rel="noopener noreffer ">AWS DevOps Engineer bootcamp</a>, you will learn how to make it your own.</p>
+<p>For now, take a screenshot of this very first post and share it with the community!</p>
+<p>You are a Cloud Talent and soon you will get your job! 🤜🤛</p>
+<iframe src="https://giphy.com/embed/srg19CG0cKMuI" width="480" height="269" style="" frameBorder="0" class="giphy-embed" allowFullScreen></iframe>]]></description>
+</item></channel>
+</rss>
