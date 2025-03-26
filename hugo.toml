@@ -3,7 +3,7 @@ baseURL = "https://yourdomain.com"
 defaultContentLanguage = "en"
 # language code
 languageCode = "en"
-title = "Cloud Talents Bootcamp Blog - Nadjib Hammoudi"
+title = "Cloud Talents Bootcamp Blog - Nadjib's"
 
 # Change the default theme to be use when building the site with Hugo
 theme = "LoveIt"
@@ -97,7 +97,7 @@ theme = "LoveIt"
   #  App icon config
   [params.app]
     # optional site title override for the app when added to an iOS home screen or Android launcher
-    title = "Cloud Talents Bootcamp Blog - Nadjib Hammoudi"
+    title = "Cloud Talents Bootcamp Blog - Nadjib's"
     # whether to omit favicon resource links
     noFavicon = false
     # modern SVG favicon to use in place of older style .png and .ico files
@@ -142,7 +142,7 @@ theme = "LoveIt"
       # URL of the LOGO
       logo = ""
       # title name
-      name = "Cloud Talents Bootcamp Blog - Nadjib Hammoudi"
+      name = "Cloud Talents Bootcamp Blog - Nadjib's"
       # you can add extra information before the name (HTML format is supported), such as icons
       pre = ""
       # you can add extra information after the name (HTML format is supported), such as icons
@@ -198,7 +198,7 @@ theme = "LoveIt"
       # URL of avatar shown in home page (LINK_TO_YOUR_PHOTO_BELOW)
       avatarURL = "https://avatars.githubusercontent.com/u/204764800?s=400&u=47808852317da1dc870c8db3f3cb9f6ffc2fed59&v=4"
       #  title shown in home page (HTML format is supported)
-      title = "Cloud Talents Bootcamp Blog - Nadjib Hammoudi"
+      title = "Cloud Talents Bootcamp Blog - Nadjib's"
       # subtitle shown in home page
       subtitle = "My AWS DevOps Engineering Journey"
       # whether to use typeit animation for subtitle
@@ -220,7 +220,7 @@ theme = "LoveIt"
   [params.social]
     Bitbucket = ""
     GitHub = ""
-    Linkedin = "www.linkedin.com/in/Nadjib Hammoudi-Nadjib Hammoudi"
+    Linkedin = "www.linkedin.com/in/Nadjib's-Nadjib's"
     Twitter = ""
     Gitlab = ""
     Email = ""
@@ -511,7 +511,7 @@ theme = "LoveIt"
 
 # Author config
 [author]
-  name = "Nadjib Hammoudi Nadjib Hammoudi"
+  name = "Nadjib's Nadjib's"
   email = ""
   link = ""
 
